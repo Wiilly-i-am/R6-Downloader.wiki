@@ -3,7 +3,7 @@ Welcome to the R6-Downloader wiki!
 If You are struggling to install and setup the downloader then you should find your self here!
 V1.0A
 
-## A few basics:
+## A few basics
 
 * You NEED Steam to use this.
 
