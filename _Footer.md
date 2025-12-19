@@ -1,1 +1,1 @@
-Welcome to the R6-Dwonloader Wiki Provided by @The-Chilliest-Willy-Ever For @AKrisz2
+Welcome to the R6-Downloader Wiki Provided by @The-Chilliest-Willy-Ever For @AKrisz2
